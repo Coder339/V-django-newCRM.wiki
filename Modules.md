@@ -1,5 +1,5 @@
 *Modules are different App names*
-### Accounts:
+### accounts:
 create two models in model.py 
   - EmployeeAccount
   - CustomerAccount
