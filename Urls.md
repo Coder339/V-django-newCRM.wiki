@@ -1,4 +1,4 @@
-The `urlpatterns` list routes URLs to views. 
+The `urlpatterns` list routes URLs to views and apis
 
 [For more information please click here](https://docs.djangoproject.com/en/3.0/topics/http/urls/)
 
@@ -28,9 +28,10 @@ Examples:
     path('admin/', admin.site.urls),
     path('accounts/',include('accounts.urls')),
     path('finance/',include('finance.urls')),
-    path('business/',include('business_development.urls')),
+    path('project/',include('ProjectManagement.urls')),
     path('hr/',include('HR.urls')),
     path('payroll/',include('payroll.urls')),
+    path('services/',include('services.urls')),
     path('sla/',include('SLA.urls')),
     path('',home),
 ]                                   
@@ -41,15 +42,15 @@ Examples:
     
 - *routes to admin panel*
 
-`path('accounts/',include('accounts.urls')),`
+`path('accounts/',include('authentication.urls')),`
     
-- *routes to accounts module*
+- *routes to authentication module*
 
 `path('finance/',include('finance.urls')),`
 
 - *routes to finance module*
 
-`path('business/',include('business_development.urls')),`
+`path('project/',include('ProjectManagement.urls')),`
 
 - *routes to business developement module*
 
@@ -60,6 +61,10 @@ Examples:
 `path('payroll/',include('payroll.urls')),`
 
 - *routes to payroll module*
+
+`path('service/',include('services.urls')),`
+
+- *routes to service module*
 
 `path('sla/',include('SLA.urls')),`
 
