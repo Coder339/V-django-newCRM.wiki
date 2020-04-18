@@ -42,9 +42,24 @@ Examples:
     
 - *routes to admin panel*
 
-`path('accounts/',include('authentication.urls')),`
+   _if you type **http://127.0.0.1:8000/admin/** it will take you to the panel mentioned below_
+
+   **Note:** your local server should be running by executing the command in terminal`python manage.py runserver`
+  
+   ![admin panel](http://i.xp.io/23eYSbrq.png)
+
+`path('profile/',include('authentication.urls')),`
     
 - *routes to authentication module*
+
+  ![profiles](http://i.xp.io/23fhbcuM.png)
+
+  
+  after routing to the authentication module we have defined many urls again which routes to the another pages/panels
+  
+  ![auth-urls](http://i.xp.io/23fYDX0w.png)
+  
+  if 
 
 `path('finance/',include('finance.urls')),`
 
@@ -73,6 +88,9 @@ Examples:
 `path('',home),`
 
 - *routes to home web page*
+
+
+
 
 
 
