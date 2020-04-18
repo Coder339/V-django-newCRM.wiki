@@ -58,8 +58,10 @@ Examples:
   after routing to the authentication module we have defined many urls again which routes to the another pages/panels
   
   ![auth-urls](http://i.xp.io/23fYDX0w.png)
+
   
-  if 
+
+**Same you can applied for other modules**  
 
 `path('finance/',include('finance.urls')),`
 
